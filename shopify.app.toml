@@ -1,7 +1,7 @@
 # Learn more about configuring your app at https://shopify.dev/docs/apps/tools/cli/configuration
 
-client_id = "f55a59c90c0cd946da6261696a28689d"
-name = "AutoShip"
+client_id = "b05cdbe9dd5aa77e853b18f2b974ba6a"
+name = "AutoShipS"
 application_url = "https://auto-ship-f.vercel.app/"
 embedded = true
 

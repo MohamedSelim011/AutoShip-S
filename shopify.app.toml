@@ -2,14 +2,14 @@
 
 client_id = "b05cdbe9dd5aa77e853b18f2b974ba6a"
 name = "AutoShipS"
-application_url = "https://auto-ship-f.vercel.app/"
+application_url = "https://auto-ship-s.vercel.app/"
 embedded = true
 
 [build]
 automatically_update_urls_on_dev = true
 
 [webhooks]
-api_version = "2026-01"
+api_version = "2026-01" 
 
   [[webhooks.subscriptions]]
   topics = [ "app/uninstalled" ]
